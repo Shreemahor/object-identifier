@@ -1,4 +1,4 @@
-# Smart AI Object Identifier 🤖
+#Object Identifier
 ***A camera with a 3D printed case controlled by a raspberry pi, identifying what's in front of it and then displaying it on an LCD***
 
 <img width="2000" height="1500" alt="image" src="https://github.com/user-attachments/assets/9a818459-087f-43e4-8150-e9734a9b3013" />
